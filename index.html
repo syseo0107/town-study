@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>하남 마을 주민 스터디</title>
-<meta name="claude:search" content="하남시 주민이 모여 데이터 분석으로 지역 문제를 푸는 마을 주민 스터디의 소개 웹사이트. 모임 목적, 8개월 월별 커리큘럼, 참여 대상, 운영진 역할, 예산 내역, 사업 종료 후 계획을 한 페이지에서 읽는다. 강 빛깔의 청록색을 쓴 차분한 한국어 랜딩 페이지.">
+<meta name="claude:search" content="하남시 주민이 모여 데이터 분석으로 지역 문제를 푸는 마을 주민 스터디의 소개 웹사이트. 모임 목적, 2025년 월별 커리큘럼, 2026년 후속 계획, 참여 대상, 운영진 역할, 예산 내역, 사업 종료 후 계획을 한 페이지에서 읽는다. 강 빛깔의 청록색을 쓴 차분한 한국어 랜딩 페이지.">
 <meta name="description" content="하남시 주민이 함께 배우고, 데이터로 지역 문제를 푸는 마을 주민 스터디.">
 <meta name="theme-color" content="#0b6e6b">
 <meta property="og:title" content="지역 문제 해결을 위한 마을 주민 스터디">
@@ -170,6 +170,24 @@ section { padding: 56px 0; border-top: 1px solid var(--line); }
 .legend span { display: inline-flex; gap: 8px; align-items: center; }
 .legend .kind { width: 52px; }
 
+/* 2026 */
+.shift { border-top: 2px solid var(--ink); }
+.shift li { display: grid; grid-template-columns: 72px 1fr 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.55; }
+.shift b { color: var(--accent); font-weight: 700; }
+.shift .from { color: var(--muted); }
+.shift .to { font-weight: 600; }
+.shift .head { font-size: 14px; color: var(--muted); padding: 8px 0; }
+.shift .head span { font-weight: 400; color: var(--muted); }
+.draft { display: inline-block; font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 0; vertical-align: middle; margin-left: 6px; padding: 2px 8px; border-radius: 3px; background: var(--mark); color: #12262b; }
+.month .q { font-size: 17px; }
+.month ul.plain li { display: block; }
+@media (max-width: 460px) {
+  .shift li { grid-template-columns: 1fr; gap: 2px; }
+  .shift .head { display: none; }
+  .shift .from::before { content: "2025 · "; }
+  .shift .to::before { content: "2026 · "; }
+}
+
 /* 참여 */
 .who { display: flex; flex-wrap: wrap; gap: 8px; }
 .who li { padding: 6px 14px; border: 1px solid var(--ink); border-radius: 999px; font-size: 16px; font-weight: 600; }
@@ -250,11 +268,12 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
     <nav aria-label="섹션 이동">
       <a href="#why">왜 모이나</a>
       <a href="#what">하는 일</a>
-      <a href="#curriculum">8개월 일정</a>
+      <a href="#curriculum">2025년 일정</a>
+      <a href="#y2026">2026년 계획</a>
       <a href="#join">참여</a>
       <a href="#team">운영</a>
       <a href="#budget">예산</a>
-      <a href="#next">이후 계획</a>
+      <a href="#next">지속 계획</a>
     </nav>
   </div>
 </div>
@@ -264,9 +283,9 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
     <p class="eyebrow">2025년 하남시 마을공동체 주민제안 공모사업 · 공동체활동 형성 분야</p>
     <h1>지역 문제 해결을 위한 <mark>마을 주민 스터디</mark></h1>
     <p class="lead">하남에 사는 기획자, 창업자, 프리랜서가 매주 모여 함께 배우고, 데이터를 분석해 우리 동네 문제의 해결 방안을 제품으로 만들어 봅니다.</p>
-    <p class="cta"><a class="btn primary" href="#curriculum">8개월 일정 보기</a><a class="btn" href="#join">참여 안내</a></p>
+    <p class="cta"><a class="btn primary" href="#curriculum">2025년 일정 보기</a><a class="btn" href="#y2026">2026년 계획 보기</a></p>
     <dl class="facts">
-      <div><dt>기간</dt><dd>2025년 4월 ~ 11월 <span class="num">(8개월)</span></dd></div>
+      <div><dt>기간</dt><dd>2025년 4월 ~ 11월 <span class="num">(1기, 8개월)</span></dd></div>
       <div><dt>모임</dt><dd>주 1회, 오후 7시 ~ 9시</dd></div>
       <div><dt>장소</dt><dd>하남시디지털도서관</dd></div>
       <div><dt>대상</dt><dd>하남시 주민</dd></div>
@@ -313,7 +332,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
 
   <section id="curriculum">
     <div class="wrap sec">
-      <header><h2>8개월 일정</h2><p>2025년 4월 ~ 11월<br>월 4회, 모두 하남시디지털도서관</p></header>
+      <header><h2>2025년 일정</h2><p>1기, 4월 ~ 11월 (8개월)<br>월 4회, 모두 하남시디지털도서관</p></header>
       <div class="body">
         <div class="legend" aria-hidden="true">
           <span><span class="kind learn">학습</span>이론 수업</span>
@@ -346,6 +365,40 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
             <li><span class="kind learn">학습</span>테스트 시나리오 작성 및 배포 준비</li>
             <li><span class="kind talk">발표</span><strong>제품 1.0 오픈</strong></li></ul></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="y2026">
+    <div class="wrap sec">
+      <header><h2>2026년 계획 <span class="draft">안</span></h2><p>2기, 형성에서 성장으로<br>2025년 활동을 잇는 후속 계획</p></header>
+      <div class="body">
+        <p class="prose">2025년에 모임을 만들고 첫 제품을 여는 데 집중했다면, 2026년에는 그 모임이 스스로 굴러가도록 만들고 더 많은 이웃에게 엽니다. 사업 완료 후 활동 계획으로 세운 네 가지를 한 해 동안 실행합니다.</p>
+        <ul class="shift">
+          <li class="head" aria-hidden="true"><span></span><span>2025년 (1기)</span><span>2026년 (2기)</span></li>
+          <li><b>운영</b><span class="from">대표가 이끄는 스터디</span><span class="to">1기 참가자가 차기 운영진이 되는 자율 운영</span></li>
+          <li><b>배움</b><span class="from">데이터 리터러시, HTML/CSS, Figma, Python, SQL 기초 학습</span><span class="to">제품 1.0을 운영하며 배우는 실전 데이터 분석과 개선</span></li>
+          <li><b>연결</b><span class="from">내부 세미나와 외부 연사 초청</span><span class="to">창업지원센터, 지역 기업과 함께 여는 정기 네트워킹과 공개 강연</span></li>
+          <li><b>소통</b><span class="from">주 1회 오프라인 모임</span><span class="to">오프라인 모임에 디스코드, 카카오톡 오픈채팅방 상시 운영을 더함</span></li>
+        </ul>
+        <div class="months">
+          <div class="month"><div class="m q">1분기</div><ul class="plain">
+            <li>1기 활동 회고와 성과 정리</li>
+            <li>차기 운영진 선정, 역할 인수인계</li>
+            <li>2기 참가자 모집</li></ul></div>
+          <div class="month"><div class="m q">2분기</div><ul class="plain">
+            <li>제품 1.0 사용 데이터와 주민 피드백 수집</li>
+            <li>피드백을 반영한 제품 개선</li>
+            <li>공개 강연과 네트워킹</li></ul></div>
+          <div class="month"><div class="m q">3분기</div><ul class="plain">
+            <li>두 번째 지역 문제 주제 선정과 데이터 분석</li>
+            <li>새 프로토타입 제작과 중간발표</li>
+            <li>지역 단체, 기관과 공동 프로젝트 추진</li></ul></div>
+          <div class="month ship"><div class="m q">4분기</div><ul class="plain">
+            <li>2기 성과 공유회</li>
+            <li><strong>다음 해 운영진과 계획 확정</strong></li></ul></div>
+        </div>
+        <p class="note">2026년 내용은 2025년 사업계획서의 사업 완료 후 활동 계획을 바탕으로 정리한 계획(안)입니다. 세부 일정과 장소는 확정되는 대로 안내합니다.</p>
       </div>
     </div>
   </section>
@@ -426,7 +479,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
 
   <section id="next">
     <div class="wrap sec">
-      <header><h2>이후 계획</h2><p>공모사업이 끝난 뒤에도 계속합니다</p></header>
+      <header><h2>지속 계획</h2><p>공모사업이 끝난 뒤에도 계속합니다</p></header>
       <div class="body two">
         <div>
           <h3>사업 완료 후 활동</h3>
