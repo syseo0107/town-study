@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>하남 마을 주민 스터디</title>
-<meta name="claude:search" content="하남시 주민이 모여 데이터 분석으로 지역 문제를 푸는 마을 주민 스터디의 소개 웹사이트. 모임 목적, 2025년 월별 커리큘럼, 2026년 후속 계획, 참여 대상, 운영진 역할, 예산 내역, 사업 종료 후 계획을 한 페이지에서 읽는다. 강 빛깔의 청록색을 쓴 차분한 한국어 랜딩 페이지.">
+<meta name="claude:search" content="하남시 주민이 모여 데이터 분석으로 지역 문제를 푸는 마을 주민 스터디의 소개 웹사이트. 모임 목적, 2025년 월별 커리큘럼, 2026년 월별 일정, 참여 대상, 운영진 역할, 예산 내역, 사업 종료 후 계획을 한 페이지에서 읽는다. 강 빛깔의 청록색을 쓴 차분한 한국어 랜딩 페이지.">
 <meta name="description" content="하남시 주민이 함께 배우고, 데이터로 지역 문제를 푸는 마을 주민 스터디.">
 <meta name="theme-color" content="#0b6e6b">
 <meta property="og:title" content="지역 문제 해결을 위한 마을 주민 스터디">
@@ -179,7 +179,8 @@ section { padding: 56px 0; border-top: 1px solid var(--line); }
 .shift .head { font-size: 14px; color: var(--muted); padding: 8px 0; }
 .shift .head span { font-weight: 400; color: var(--muted); }
 .draft { display: inline-block; font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 0; vertical-align: middle; margin-left: 6px; padding: 2px 8px; border-radius: 3px; background: var(--mark); color: #12262b; }
-.month .q { font-size: 17px; }
+.facts.sub { margin-top: 0; border-top: 1px solid var(--line); }
+.facts.sub dd { font-size: 17px; }
 .month ul.plain li { display: block; }
 @media (max-width: 460px) {
   .shift li { grid-template-columns: 1fr; gap: 2px; }
@@ -269,7 +270,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
       <a href="#why">왜 모이나</a>
       <a href="#what">하는 일</a>
       <a href="#curriculum">2025년 일정</a>
-      <a href="#y2026">2026년 계획</a>
+      <a href="#y2026">2026년 일정</a>
       <a href="#join">참여</a>
       <a href="#team">운영</a>
       <a href="#budget">예산</a>
@@ -283,9 +284,9 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
     <p class="eyebrow">2025년 하남시 마을공동체 주민제안 공모사업 · 공동체활동 형성 분야</p>
     <h1>지역 문제 해결을 위한 <mark>마을 주민 스터디</mark></h1>
     <p class="lead">하남에 사는 기획자, 창업자, 프리랜서가 매주 모여 함께 배우고, 데이터를 분석해 우리 동네 문제의 해결 방안을 제품으로 만들어 봅니다.</p>
-    <p class="cta"><a class="btn primary" href="#curriculum">2025년 일정 보기</a><a class="btn" href="#y2026">2026년 계획 보기</a></p>
+    <p class="cta"><a class="btn primary" href="#curriculum">2025년 일정 보기</a><a class="btn" href="#y2026">2026년 일정 보기</a></p>
     <dl class="facts">
-      <div><dt>기간</dt><dd>2025년 4월 ~ 11월 <span class="num">(1기, 8개월)</span></dd></div>
+      <div><dt>기간</dt><dd>2025년 1기 · 2026년 2기 <span class="num">(각 4월 ~ 11월)</span></dd></div>
       <div><dt>모임</dt><dd>주 1회, 오후 7시 ~ 9시</dd></div>
       <div><dt>장소</dt><dd>하남시디지털도서관</dd></div>
       <div><dt>대상</dt><dd>하남시 주민</dd></div>
@@ -371,9 +372,15 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
 
   <section id="y2026">
     <div class="wrap sec">
-      <header><h2>2026년 계획 <span class="draft">안</span></h2><p>2기, 형성에서 성장으로<br>2025년 활동을 잇는 후속 계획</p></header>
+      <header><h2>2026년 일정</h2><p>2기, 4월 ~ 11월 (8개월)<br>형성에서 성장으로</p></header>
       <div class="body">
-        <p class="prose">2025년에 모임을 만들고 첫 제품을 여는 데 집중했다면, 2026년에는 그 모임이 스스로 굴러가도록 만들고 더 많은 이웃에게 엽니다. 사업 완료 후 활동 계획으로 세운 네 가지를 한 해 동안 실행합니다.</p>
+        <p class="prose">2025년에 모임을 만들고 첫 제품을 여는 데 집중했다면, 2026년에는 그 모임이 스스로 굴러가도록 만들고 더 많은 이웃에게 엽니다. 1기에서 연 제품 1.0을 실제로 운영하며 고치고, 두 번째 지역 문제에 도전합니다.</p>
+        <dl class="facts sub">
+          <div><dt>기간</dt><dd>2026년 4월 ~ 11월</dd></div>
+          <div><dt>모임</dt><dd>주 1회, 오후 7시 ~ 9시</dd></div>
+          <div><dt>장소</dt><dd>하남시디지털도서관</dd></div>
+          <div><dt>대상</dt><dd>하남시 주민</dd></div>
+        </dl>
         <ul class="shift">
           <li class="head" aria-hidden="true"><span></span><span>2025년 (1기)</span><span>2026년 (2기)</span></li>
           <li><b>운영</b><span class="from">대표가 이끄는 스터디</span><span class="to">1기 참가자가 차기 운영진이 되는 자율 운영</span></li>
@@ -381,24 +388,36 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14p
           <li><b>연결</b><span class="from">내부 세미나와 외부 연사 초청</span><span class="to">창업지원센터, 지역 기업과 함께 여는 정기 네트워킹과 공개 강연</span></li>
           <li><b>소통</b><span class="from">주 1회 오프라인 모임</span><span class="to">오프라인 모임에 디스코드, 카카오톡 오픈채팅방 상시 운영을 더함</span></li>
         </ul>
-        <div class="months">
-          <div class="month"><div class="m q">1분기</div><ul class="plain">
-            <li>1기 활동 회고와 성과 정리</li>
-            <li>차기 운영진 선정, 역할 인수인계</li>
-            <li>2기 참가자 모집</li></ul></div>
-          <div class="month"><div class="m q">2분기</div><ul class="plain">
-            <li>제품 1.0 사용 데이터와 주민 피드백 수집</li>
-            <li>피드백을 반영한 제품 개선</li>
-            <li>공개 강연과 네트워킹</li></ul></div>
-          <div class="month"><div class="m q">3분기</div><ul class="plain">
-            <li>두 번째 지역 문제 주제 선정과 데이터 분석</li>
-            <li>새 프로토타입 제작과 중간발표</li>
-            <li>지역 단체, 기관과 공동 프로젝트 추진</li></ul></div>
-          <div class="month ship"><div class="m q">4분기</div><ul class="plain">
-            <li>2기 성과 공유회</li>
-            <li><strong>다음 해 운영진과 계획 확정</strong></li></ul></div>
+        <div>
+          <p style="font-size:15px;color:var(--muted);margin-bottom:10px">2기에 함께 배우는 것</p>
+          <ul class="stack"><li>사용자 조사</li><li>데이터 시각화</li><li>공공데이터 활용</li><li>제품 운영과 개선</li></ul>
         </div>
-        <p class="note">2026년 내용은 2025년 사업계획서의 사업 완료 후 활동 계획을 바탕으로 정리한 계획(안)입니다. 세부 일정과 장소는 확정되는 대로 안내합니다.</p>
+        <div class="months">
+          <div class="month"><div class="m">4월</div><ul>
+            <li><span class="kind learn">학습</span>2기 오리엔테이션, 1기 학습 내용 복습</li>
+            <li><span class="kind">실무</span>제품 1.0 사용 데이터 점검 및 개선 과제 정리</li>
+            <li><span class="kind talk">발표</span>내부 세미나: 1기 프로젝트 회고</li></ul></div>
+          <div class="month"><div class="m">5월</div><ul>
+            <li><span class="kind learn">학습</span>사용자 조사와 인터뷰 설계</li>
+            <li><span class="kind">실무</span>주민 피드백 수집 및 개선 우선순위 결정</li></ul></div>
+          <div class="month"><div class="m">6월</div><ul>
+            <li><span class="kind learn">학습</span>데이터 시각화와 대시보드</li>
+            <li><span class="kind talk">발표</span>중간발표 및 제품 1.1 개선안 설계</li></ul></div>
+          <div class="month"><div class="m">7월</div><ul>
+            <li><span class="kind learn">학습</span>공공데이터 활용</li>
+            <li><span class="kind">실무</span>두 번째 지역 문제 주제 선정 및 데이터 분석</li>
+            <li><span class="kind talk">발표</span>공개 강연: 데이터로 본 우리 동네</li></ul></div>
+          <div class="month"><div class="m">8월</div><ul>
+            <li><span class="kind">실무</span>제품 1.1 개선 작업, 두 번째 프로젝트 프로토타입 제작</li></ul></div>
+          <div class="month"><div class="m">9월</div><ul>
+            <li><span class="kind">실무</span>프로토타입 주민 테스트 및 피드백 반영</li>
+            <li><span class="kind talk">발표</span>공개 세미나: 지역 문제 해결 사례 공유</li></ul></div>
+          <div class="month"><div class="m">10월</div><ul>
+            <li><span class="kind talk">발표</span>제품 1.1 배포, 두 번째 프로토타입 발표 및 성과 트래킹</li></ul></div>
+          <div class="month ship"><div class="m">11월</div><ul>
+            <li><span class="kind learn">학습</span>운영 매뉴얼 정리 및 차기 운영진 인수인계</li>
+            <li><span class="kind talk">발표</span><strong>2기 성과 공유회</strong></li></ul></div>
+        </div>
       </div>
     </div>
   </section>
